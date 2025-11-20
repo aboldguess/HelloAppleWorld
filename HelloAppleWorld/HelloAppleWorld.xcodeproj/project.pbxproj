@@ -1,0 +1,299 @@
+// !$*UTF8*$!
+// File: project.pbxproj
+// Purpose: Mini README - Describes build settings and project graph for the HelloAppleWorld iOS app.
+// Notes: Generated to support SwiftUI, iOS 17+ targets, and simple Debug/Release configurations.
+{
+archiveVersion = 1;
+classes = {
+};
+objectVersion = 56;
+objects = {
+
+/* Begin PBXBuildFile section */
+F64A7C722CF9A0D800BEB7A5 /* HelloAppleWorldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64A7C6A2CF9A0D800BEB7A5 /* HelloAppleWorldApp.swift */; };
+F64A7C732CF9A0D800BEB7A5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64A7C6B2CF9A0D800BEB7A5 /* ContentView.swift */; };
+F64A7C7A2CF9A0D800BEB7A5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F64A7C742CF9A0D800BEB7A5 /* Preview Assets.xcassets */; };
+F64A7C7B2CF9A0D800BEB7A5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F64A7C6C2CF9A0D800BEB7A5 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+F64A7C662CF9A0D800BEB7A5 /* HelloAppleWorld.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HelloAppleWorld.app; sourceTree = BUILT_PRODUCTS_DIR; };
+F64A7C6A2CF9A0D800BEB7A5 /* HelloAppleWorldApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HelloAppleWorldApp.swift; sourceTree = "<group>"; };
+F64A7C6B2CF9A0D800BEB7A5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+F64A7C6C2CF9A0D800BEB7A5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+F64A7C6D2CF9A0D800BEB7A5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+F64A7C742CF9A0D800BEB7A5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+F64A7C5D2CF9A0D700BEB7A5 /* Frameworks */ = {
+isa = PBXFrameworksBuildPhase;
+buildActionMask = 2147483647;
+files = (
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+F64A7C572CF9A0D700BEB7A5 = {
+isa = PBXGroup;
+children = (
+F64A7C692CF9A0D800BEB7A5 /* HelloAppleWorld */,
+F64A7C652CF9A0D800BEB7A5 /* Products */,
+);
+sourceTree = "<group>";
+};
+F64A7C652CF9A0D800BEB7A5 /* Products */ = {
+isa = PBXGroup;
+children = (
+F64A7C662CF9A0D800BEB7A5 /* HelloAppleWorld.app */,
+);
+name = Products;
+sourceTree = "<group>";
+};
+F64A7C692CF9A0D800BEB7A5 /* HelloAppleWorld */ = {
+isa = PBXGroup;
+children = (
+F64A7C6A2CF9A0D800BEB7A5 /* HelloAppleWorldApp.swift */,
+F64A7C6B2CF9A0D800BEB7A5 /* ContentView.swift */,
+F64A7C6C2CF9A0D800BEB7A5 /* Assets.xcassets */,
+F64A7C6D2CF9A0D800BEB7A5 /* Info.plist */,
+F64A7C732CF9A0D800BEB7A5 /* Preview Content */,
+);
+path = HelloAppleWorld;
+sourceTree = "<group>";
+};
+F64A7C732CF9A0D800BEB7A5 /* Preview Content */ = {
+isa = PBXGroup;
+children = (
+F64A7C742CF9A0D800BEB7A5 /* Preview Assets.xcassets */,
+);
+path = "Preview Content";
+sourceTree = "<group>";
+};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+F64A7C5E2CF9A0D700BEB7A5 /* HelloAppleWorld */ = {
+isa = PBXNativeTarget;
+buildConfigurationList = F64A7C7F2CF9A0D800BEB7A5 /* Build configuration list for PBXNativeTarget "HelloAppleWorld" */;
+buildPhases = (
+F64A7C5B2CF9A0D700BEB7A5 /* Sources */,
+F64A7C5D2CF9A0D700BEB7A5 /* Frameworks */,
+F64A7C5F2CF9A0D700BEB7A5 /* Resources */,
+);
+buildRules = (
+);
+dependencies = (
+);
+name = HelloAppleWorld;
+productName = HelloAppleWorld;
+productReference = F64A7C662CF9A0D800BEB7A5 /* HelloAppleWorld.app */;
+productType = "com.apple.product-type.application";
+};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+F64A7C582CF9A0D700BEB7A5 /* Project object */ = {
+isa = PBXProject;
+attributes = {
+BuildIndependentTargetsInParallel = 1;
+LastSwiftUpdateCheck = 1510;
+LastUpgradeCheck = 1510;
+TargetAttributes = {
+F64A7C5E2CF9A0D700BEB7A5 = {
+CreatedOnToolsVersion = 15.1;
+};
+};
+};
+buildConfigurationList = F64A7C5A2CF9A0D700BEB7A5 /* Build configuration list for PBXProject "HelloAppleWorld" */;
+compatibilityVersion = "Xcode 15.0";
+developmentRegion = en;
+hasScannedForEncodings = 0;
+knownRegions = (
+en,
+); 
+mainGroup = F64A7C572CF9A0D700BEB7A5;
+productRefGroup = F64A7C652CF9A0D800BEB7A5 /* Products */;
+projectDirPath = "";
+projectRoot = "";
+targets = (
+F64A7C5E2CF9A0D700BEB7A5 /* HelloAppleWorld */,
+);
+};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+F64A7C5F2CF9A0D700BEB7A5 /* Resources */ = {
+isa = PBXResourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (
+F64A7C7B2CF9A0D800BEB7A5 /* Assets.xcassets in Resources */,
+F64A7C7A2CF9A0D800BEB7A5 /* Preview Assets.xcassets in Resources */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+F64A7C5B2CF9A0D700BEB7A5 /* Sources */ = {
+isa = PBXSourcesBuildPhase;
+buildActionMask = 2147483647;
+files = (
+F64A7C732CF9A0D800BEB7A5 /* ContentView.swift in Sources */,
+F64A7C722CF9A0D800BEB7A5 /* HelloAppleWorldApp.swift in Sources */,
+);
+runOnlyForDeploymentPostprocessing = 0;
+};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+F64A7C7D2CF9A0D800BEB7A5 /* Debug */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ALWAYS_SEARCH_USER_PATHS = NO;
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+CLANG_ANALYZER_NONNULL = YES;
+CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+CLANG_ENABLE_OBJC_WEAK = YES;
+CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_ASSET_PATHS = "\"HelloAppleWorld/Preview Content\"";
+DEVELOPMENT_TEAM = "";
+ENABLE_PREVIEWS = YES;
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+GENERATE_INFOPLIST_FILE = NO;
+INFOPLIST_FILE = HelloAppleWorld/Info.plist;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.HelloAppleWorld;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SDKROOT = iphoneos;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+};
+name = Debug;
+};
+F64A7C7E2CF9A0D800BEB7A5 /* Release */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ALWAYS_SEARCH_USER_PATHS = NO;
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+CLANG_ANALYZER_NONNULL = YES;
+CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+CLANG_ENABLE_MODULES = YES;
+CLANG_ENABLE_OBJC_ARC = YES;
+CLANG_ENABLE_OBJC_WEAK = YES;
+CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_ASSET_PATHS = "\"HelloAppleWorld/Preview Content\"";
+DEVELOPMENT_TEAM = "";
+ENABLE_PREVIEWS = YES;
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+GENERATE_INFOPLIST_FILE = NO;
+INFOPLIST_FILE = HelloAppleWorld/Info.plist;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.HelloAppleWorld;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SDKROOT = iphoneos;
+SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+VALIDATE_PRODUCT = YES;
+};
+name = Release;
+};
+F64A7C802CF9A0D800BEB7A5 /* Debug */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_ASSET_PATHS = "\"HelloAppleWorld/Preview Content\"";
+DEVELOPMENT_TEAM = "";
+ENABLE_PREVIEWS = YES;
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+GENERATE_INFOPLIST_FILE = NO;
+INFOPLIST_FILE = HelloAppleWorld/Info.plist;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.HelloAppleWorld;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SDKROOT = iphoneos;
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+};
+name = Debug;
+};
+F64A7C812CF9A0D800BEB7A5 /* Release */ = {
+isa = XCBuildConfiguration;
+buildSettings = {
+ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+CODE_SIGN_STYLE = Automatic;
+CURRENT_PROJECT_VERSION = 1;
+DEVELOPMENT_ASSET_PATHS = "\"HelloAppleWorld/Preview Content\"";
+DEVELOPMENT_TEAM = "";
+ENABLE_PREVIEWS = YES;
+ENABLE_USER_SCRIPT_SANDBOXING = YES;
+GENERATE_INFOPLIST_FILE = NO;
+INFOPLIST_FILE = HelloAppleWorld/Info.plist;
+IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+MARKETING_VERSION = 1.0;
+PRODUCT_BUNDLE_IDENTIFIER = com.example.HelloAppleWorld;
+PRODUCT_NAME = "$(TARGET_NAME)";
+SDKROOT = iphoneos;
+SWIFT_EMIT_LOC_STRINGS = YES;
+SWIFT_VERSION = 5.0;
+TARGETED_DEVICE_FAMILY = "1,2";
+VALIDATE_PRODUCT = YES;
+};
+name = Release;
+};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+F64A7C5A2CF9A0D700BEB7A5 /* Build configuration list for PBXProject "HelloAppleWorld" */ = {
+isa = XCConfigurationList;
+buildConfigurations = (
+F64A7C7D2CF9A0D800BEB7A5 /* Debug */,
+F64A7C7E2CF9A0D800BEB7A5 /* Release */,
+);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+F64A7C7F2CF9A0D800BEB7A5 /* Build configuration list for PBXNativeTarget "HelloAppleWorld" */ = {
+isa = XCConfigurationList;
+buildConfigurations = (
+F64A7C802CF9A0D800BEB7A5 /* Debug */,
+F64A7C812CF9A0D800BEB7A5 /* Release */,
+);
+defaultConfigurationIsVisible = 0;
+defaultConfigurationName = Release;
+};
+/* End XCConfigurationList section */
+
+};
+rootObject = F64A7C582CF9A0D700BEB7A5 /* Project object */;
+}
